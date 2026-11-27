@@ -1,0 +1,213 @@
+{
+  "cv_style_source": "applications/google-student-researcher-2026-11/document.yaml",
+  "cv_peer_review": {
+    "highlights": [
+      "**2026:** Conferences: ICLR; NeurIPS Evaluations and Datasets Track. Workshops: AABA4ET, NeurIPS; Social Simulation with LLMs, COLM.",
+      "**2025:** Conferences: ICML; ICLR. Workshops: New in ML, ICML; FMSD, ICML.",
+      "**2024:** Conferences: ICML; ICLR. Workshops: TSALM, NeurIPS.",
+      "**2023:** Conferences: ICML; NeurIPS. Workshops: MASEC, NeurIPS. Competition proceedings: AI4ClimateCoop.",
+      "**2022:** Workshops: AI4ABM, ICML. Symposia: Montreal AI Symposium.",
+      "**2021:** Symposia: Montreal AI Symposium.",
+      "**2020:** Symposia: Montreal AI Symposium."
+    ],
+    "sources": ["private reviewing-email-audit-2026-11-27.json", "private reviewing-history-2026-11-27.json", "existing CV: Montreal AI Symposium 2020–2022"],
+    "notes": "Venue-level service only; no paper counts. Submitted-review receipts support all listed venue-years except Montreal AI Symposium 2022, whose reviewer service is supported by existing CV and reviewer correspondence. Invitations alone are excluded. Private audit ledgers and submission IDs must remain outside the public repository."
+  },
+  "cv_hidden_roles": ["role-stealth"],
+  "cv_service_entries": [
+    {
+      "section": "Academic Service and Leadership",
+      "entry": {
+        "name": "Organizer — [New in ML Workshop, ICML 2025](https://newinml.github.io/NewInML2025ICML/)",
+        "date": 2025
+      },
+      "sources": ["academic_cv/main.tex:532", "https://newinml.github.io/NewInML2025ICML/", "user-provided:2026-11-27"],
+      "notes": "Previously embedded in the Professional Service list. Official workshop page lists Andrew Williams among Program Chairs. Promoted to a standalone organizer entry; remove the aggregate-list duplicate."
+    }
+  ],
+  "cv_role_fragments": {
+    "role-youth-rehabilitation-educator": ["program-delivery", "assessment", "collaboration"]
+  },
+  "cv_role_adaptations": {
+    "role-youth-rehabilitation-educator": {
+      "program-delivery": "Supported youths with daily living activities."
+    }
+  },
+  "cv_course_entries": [
+    {
+      "section": "Teaching Experience",
+      "entry": {
+        "name": "Teaching Assistant — Université de Montréal",
+        "date": "Winter 2026",
+        "summary": "[STT 3795 — Fondements théoriques en science des données](https://dms.umontreal.ca/~www/2026/H/STT3795.pdf)."
+      },
+      "sources": ["user-provided:2026-11-27", "https://dms.umontreal.ca/~www/2026/H/STT3795.pdf"],
+      "notes": "TA role supplied by user; Winter 2026 interprets last winter. The 2026 syllabus names Adrien Aumon and Sacha Morin; the 2025 posting names Guy Wolf. Do not attribute the 2026 course to Guy Wolf without clarification. Duties not supplied."
+    },
+    {
+      "section": "Academic Service and Leadership",
+      "entry": {
+        "name": "Course Project Supervisor — McGill University",
+        "date": "Fall 2025",
+        "summary": "[Large Language Models (COMP 767 / LING 782)](https://mcgill-nlp.github.io/teaching/), taught by Siva Reddy."
+      },
+      "sources": ["user-provided:2026-11-27", "https://mcgill-nlp.github.io/teaching/comp767-ling782-F24/", "https://mcgill-nlp.github.io/teaching/comp767-ling782-W26/", "academic_resume/main.tex:70"],
+      "notes": "User confirms supervision in Siva Reddy's LLM course in Fall 2025 (2026-11-27); older CV notes mentoring in Siva's class. Course title/code identified from official offerings; participation term supplied directly by user. Student count and specific duties not supplied. Link points to the course directory."
+    }
+  ],
+  "cv_research_roles": {
+    "role-ivado-r2": ["google-research-contribution"],
+    "role-servicenow-visiting-researcher": ["forecasting-research", "industry-partnership"],
+    "role-yoshua-bengio-intern": ["google-research-contribution"]
+  },
+  "publications": [
+    "work-context-is-key",
+    "work-ai-global-climate-cooperation",
+    "work-using-unity",
+    "work-proactive-contact-tracing",
+    "work-predicting-infectiousness",
+    "work-dellmphi",
+    "work-theory-many-minds",
+    "work-lag-llama",
+    "work-random-initialization",
+    "work-superforecaster-personas",
+    "work-beyond-naive-prompting",
+    "work-dr-cik",
+    "work-impermanent",
+    "work-overcoming-modality-gap",
+    "work-rice-m-cbam",
+    "work-ai-global-climate-cooperation-2022"
+  ],
+  "publication_overrides": {
+    "work-random-initialization": {
+      "reason": "Separate equal contribution from Andrew Williams's main-advisor attribution.",
+      "authorship_annotations": [
+        {"meaning": "Equal contribution", "authors": ["Roland Riachi", "Andrew Williams"]},
+        {"meaning": "Main advisor", "authors": ["Andrew Williams"]}
+      ]
+    },
+    "work-beyond-naive-prompting": {
+      "hide_accepted_label": true,
+      "source": "https://www.jmlr.org/tmlr/papers/",
+      "reason": "Official TMLR accepted-paper list dates this paper to July 2026.",
+      "appearances": {"tmlr-2026": {"date": "2026-07"}}
+    },
+    "work-ai-global-climate-cooperation": {
+      "source": "https://proceedings.mlr.press/v267/zhang25ce.html",
+      "reason": "Match the published proceedings author order; retain equal-contribution annotations.",
+      "authors": ["Tianyu Zhang", "Andrew Williams", "Phillip Wozny", "Kai-Hendrik Cohrs", "Koen Ponse", "Marco Jiralerspong", "Soham Rajesh Phade", "Sunil Srinivasa", "Lu Li", "Yang Zhang", "Prateek Gupta", "Erman Acar", "Irina Rish", "Yoshua Bengio", "Stephan Zheng"]
+    }
+  },
+  "projects": [
+    {
+      "id": "project-context-is-key",
+      "slug": "context-is-key",
+      "fragments": [
+        "contribution"
+      ],
+      "publications": [
+        "work-context-is-key",
+        "work-overcoming-modality-gap",
+        "work-beyond-naive-prompting",
+        "work-dr-cik"
+      ],
+      "replacements": {
+        "extended the evaluation to forecast explanations": "extended the evaluation to various LLM workflows"
+      }
+    },
+    {
+      "id": "project-forecasting-agents",
+      "slug": "forecasting-agents",
+      "fragments": [
+        "contribution"
+      ],
+      "publications": [
+        "work-superforecaster-personas",
+        "work-dellmphi"
+      ]
+    },
+    {
+      "id": "project-ai4gcc",
+      "slug": "climate-cooperation",
+      "fragments": [
+        "economic-systems-and-evaluation"
+      ],
+      "replacements": {
+        "Evaluated submitted negotiation mechanisms against climate and economic objectives. Subsequent work incorporated select competition submissions into a publication [5].": "Evaluated submitted negotiation mechanisms against climate and economic objectives [5]. Ongoing work extends the framework to study carbon border adjustment mechanisms (CBAM) [8]."
+      },
+      "publications": [
+        "work-ai-global-climate-cooperation",
+        "work-rice-m-cbam"
+      ]
+    },
+    {
+      "id": "project-economic-policy-language-models",
+      "slug": "e-axes",
+      "title": "E-Axes — Improving Economic Policy Analysis with Language Models",
+      "replacements": {
+        "research on central-bank policy": "research on climate-economic policy",
+        "strengthen climate-economic policy analysis and design": "strengthen policy analysis and design"
+      },
+      "fragments": [
+        "academic-summary"
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "id": "education-phd-computer-science",
+      "description": "AI systems for decision support under uncertainty under [Irina Rish](https://www.irina-rish.com/home) and [Nicolas Chapados](https://chapados.ca/).",
+      "title": "Ph.D. in Computer Science — Université de Montréal"
+    },
+    {
+      "id": "role-stealth",
+      "title": "Co-founder and Technical Lead — Stealth",
+      "description": "Decision support in multi-agent systems."
+    },
+    {
+      "id": "role-servicenow-visiting-researcher",
+      "description": "General-purpose forecasting with contextual information."
+    },
+    {
+      "id": "role-yoshua-bengio-intern",
+      "title": "Research Intern — Mila",
+      "description": "Multi-agent deep learning for social good in [Yoshua Bengio](https://yoshuabengio.org/)'s lab."
+    },
+    {
+      "id": "role-technopedagogical-consultant",
+      "title": "Technopedagogical Consultant — Université de Montréal",
+      "description": "AI and education at the university pedagogy center."
+    },
+    {
+      "id": "education-msc-computer-science",
+      "title": "M.Sc. in Computer Science — Université de Montréal",
+      "description": "Quantum machine learning at the LITQ lab under [Gilles Brassard](http://www.iro.umontreal.ca/~brassard/web/en/) and [Alain Tapp](https://sites.google.com/view/alain-tapp-mila/)."
+    },
+    {
+      "id": "education-bsc-mathematics-economics",
+      "title": "B.Sc. in Mathematics and Economics — Concordia University",
+      "description": "Real analysis, probability theory, game theory, intergenerational mobility."
+    }
+  ],
+  "citation_ids": {
+    "1": "work-context-is-key",
+    "2": "work-dr-cik",
+    "3": "work-superforecaster-personas",
+    "4": "work-dellmphi",
+    "5": "work-ai-global-climate-cooperation",
+    "6": "work-beyond-naive-prompting",
+    "7": "work-overcoming-modality-gap",
+    "8": "work-rice-m-cbam"
+  },
+  "footnote_labels": {
+    "work-context-is-key": "Context is Key, ICML 2025",
+    "work-overcoming-modality-gap": "Overcoming the Modality Gap, ICML 2026",
+    "work-beyond-naive-prompting": "Beyond Naive Prompting, TMLR 2026",
+    "work-superforecaster-personas": "Superforecaster Personas, Social Sim@COLM 2026",
+    "work-dellmphi": "DeLLMphi, MTI-LLM@NeurIPS 2025",
+    "work-ai-global-climate-cooperation": "AI4GCC, ICML 2025",
+    "work-dr-cik": "Deep Research CiK, FMSD@ICML 2026",
+    "work-ai-global-climate-cooperation-2022": "AI4GCC, AAAI Fall Symposium 2022",
+    "work-rice-m-cbam": "RICE-M, Plan4Planet@AAAI 2026"
+  }
+}

@@ -1,6 +1,6 @@
 ---
 layout: page
 title: Curriculum Vitae
+permalink: /cv
 ---
-
-PDF coming soon.
+[Download CV (PDF)]({{ '/assets/cv/Andrew_Williams_Academic_CV.pdf' | relative_url }})

@@ -1,80 +1,31 @@
-<!--- Header and nav template site-wide -->
-<header style="position: relative; width: 95%;">
-    <style>
-        nav {
-            /* Add some padding and a background color to the nav element */
-            padding: 10px;
-        }
-
-        nav a {
-            /* Remove the underlines from the links */
-            text-decoration: none;
-            /* Make the text white and slightly larger */
-            text-decoration: none;
-        }
-
-        nav a:hover {
-            /* Change the text color when the mouse hovers over the link */
-            color: #ccc;
-        }
-    </style>
-    <h1 class="header-title">
-        <a href="{{ site.baseurl }}/">{{ site.title }}</a>
-        <a href="https://scholar.google.ca/citations?user=6gnCkJ0AAAAJ&hl=en">
-            <img src="/google-scholar-icon.svg" alt="Google Scholar link"
-                style="width: 42px; height: 42px; margin: 10px; filter: grayscale(100%) brightness(0%);" />
-        </a>
-        <a href="https://github.com/AndrewRWilliams">
-            <img src="/github-icon.svg" alt="Github link" style="width: 42px; height: 42px; margin: 10px;" />
-        </a>
-        <a href="https://www.linkedin.com/in/andrew-robert-williams/">
-            <img src="/linkedin-icon.png" alt="LinkedIn link"
-                style="width: 42px; height: 42px; margin: 10px; filter: grayscale(100%) contrast(1000%);" />
-        </a>
-    </h1>
-    <p style="margin-top: -40px; margin-left: 10px">
-        Andrew Williams
-    </p>
-    <p style="font-size: 0.85em; color: gray; margin-top: -10px; margin-left: 10px;">
-        first [dot] last [at] umontreal [dot] ca
-    </p>
-    <nav class="group">
-        <a href="{{ site.baseurl }}/work">Research</a>
-        <a href="{{ site.baseurl }}/blog">Blog</a>
-        <a href="{{ site.baseurl }}/cv">CV</a>
-    </nav>
-    <div style="position: absolute; top: 30px; right: 0; z-index: 9999;">
-        <label for="theme-toggle" style="cursor: pointer;" title="Toggle Dark Mode">
-            <input type="checkbox" id="theme-toggle" style="display: none;">
-            <span id="moon-icon" style="font-size: 42px; line-height: 1;">&#9789;</span>
-        </label>
-    </div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="theme-control">
+    <button id="theme-toggle" type="button" role="switch" aria-label="Dark mode" aria-checked="false" title="Use dark theme">
+      <span class="theme-sun" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg></span>
+      <span class="theme-track" aria-hidden="true"><span class="theme-thumb"></span></span>
+      <span class="theme-moon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.9 13.1A8.5 8.5 0 0 1 10.9 3.1a8.5 8.5 0 1 0 10 10Z"></path></svg></span>
+    </button>
+  </div>
+  <div class="site-identity">
+    <a class="site-name" href="{{ '/' | relative_url }}">{{ site.name }}</a>
+    <span class="site-brand">{{ site.title }}</span>
+  </div>
+  <div class="header-navigation">
+  <nav aria-label="Main navigation">
+    <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>About</a>
+    <a href="{{ '/work/' | relative_url }}"{% if page.url contains '/work' or page.collection == 'projects' %} aria-current="page"{% endif %}>Research</a>
+    <a href="{{ '/cv' | relative_url }}"{% if page.url contains '/cv' %} aria-current="page"{% endif %}>CV</a>
+  </nav>
+  <div class="header-tools">
+    <a class="social-link" href="https://scholar.google.ca/citations?user=6gnCkJ0AAAAJ&amp;hl=en" aria-label="Google Scholar" title="Google Scholar"><img src="{{ '/google-scholar-icon.svg' | relative_url }}" alt="" width="24" height="24"></a>
+    <a class="social-link" href="https://github.com/AndrewRWilliams" aria-label="GitHub" title="GitHub"><img src="{{ '/github-icon.svg' | relative_url }}" alt="" width="24" height="24"></a>
+    <a class="social-link" href="https://www.linkedin.com/in/andrew-robert-williams/" aria-label="LinkedIn" title="LinkedIn"><img src="{{ '/linkedin-icon.png' | relative_url }}" alt="" width="24" height="24"></a>
+  </div>
+  </div>
 </header>
 
-<script>
-    console.log("Dark mode script loaded");
-    const themeToggle = document.getElementById("theme-toggle");
-    const currentTheme = localStorage.getItem("theme");
-
-    if (currentTheme === "dark") {
-        document.body.classList.add("dark-mode");
-        themeToggle.checked = true;
-    } else if (currentTheme === "light") {
-        document.body.classList.remove("dark-mode");
-        themeToggle.checked = false;
-    } else if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
-        // System preference
-        document.body.classList.add("dark-mode");
-        themeToggle.checked = true;
-    }
-
-    themeToggle.addEventListener("change", () => {
-        if (themeToggle.checked) {
-            document.body.classList.add("dark-mode");
-            localStorage.setItem("theme", "dark");
-        } else {
-            document.body.classList.remove("dark-mode");
-            localStorage.setItem("theme", "light");
-        }
-    });
-</script>
+<dialog id="headshot-fullscreen" class="headshot-fullscreen" aria-label="Headshot of Andrew R. Williams">
+  <button class="headshot-close" type="button" aria-label="Close fullscreen headshot" autofocus>Close</button>
+  <img src="{{ '/assets/img/portrait.png' | relative_url }}" alt="Andrew R. Williams">
+</dialog>

@@ -1,0 +1,12 @@
+---
+layout: page
+---
+<section class="project-body">
+{{ content }}
+</section>
+{% assign related = site.data.publications | where_exp: 'paper', 'page.publications contains paper.id' %}
+{% if related.size > 0 %}
+<h2>Publications</h2>
+{% include publications.html papers=related %}
+{% endif %}
+<p><a href="{{ '/work/' | relative_url }}">Research</a></p>

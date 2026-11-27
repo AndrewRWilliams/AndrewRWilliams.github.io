@@ -1,0 +1,625 @@
+[
+  {
+    "id": "work-context-is-key",
+    "title": "Context is Key: A Benchmark for Forecasting with Essential Textual Information",
+    "authors": [
+      "Andrew Williams",
+      "Arjun Ashok",
+      "Étienne Marcotte",
+      "Valentina Zantedeschi",
+      "Jithendaraa Subramanian",
+      "Roland Riachi",
+      "James Requeima",
+      "Alexandre Lacoste",
+      "Irina Rish",
+      "Nicolas Chapados",
+      "Alexandre Drouin"
+    ],
+    "group": "journals-conferences",
+    "sort_date": "2025-07",
+    "url": "https://proceedings.mlr.press/v267/williams25a.html",
+    "appearances": [
+      {
+        "venue": "Montreal AI Symposium 2024",
+        "date": "2024-10-10",
+        "status": "published",
+        "type": "workshop",
+        "url": "https://montrealaisymposium.wordpress.com/accepted-papers-2014/",
+        "display_status": ""
+      },
+      {
+        "venue": "Foundation Models for Time Series Workshop at ACM ICAIF 2024",
+        "date": "2024-11-15",
+        "status": "published",
+        "type": "workshop",
+        "url": "https://openreview.net/group?id=ACM.org/ICAIF/2024/Workshop/FM4TS",
+        "display_status": ""
+      },
+      {
+        "venue": "NeurIPS 2024 Workshop on Time Series in the Age of Large Models",
+        "date": "2024-12-14",
+        "status": "published",
+        "type": "workshop",
+        "url": "https://openreview.net/forum?id=ReSNVjuPpw",
+        "display_status": ""
+      },
+      {
+        "venue": "ICML 2025",
+        "date": "2025-07",
+        "status": "published",
+        "type": "conference",
+        "url": "https://proceedings.mlr.press/v267/williams25a.html",
+        "display_status": ""
+      }
+    ],
+    "authorship_annotations": [
+      {
+        "meaning": "Equal contribution; order decided by coin toss",
+        "authors": [
+          "Andrew Williams",
+          "Arjun Ashok"
+        ]
+      },
+      {
+        "meaning": "Core contributors",
+        "authors": [
+          "Étienne Marcotte",
+          "Valentina Zantedeschi",
+          "Nicolas Chapados",
+          "Alexandre Drouin"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "work-ai-global-climate-cooperation",
+    "title": "AI for Global Climate Cooperation: Modeling Global Climate Negotiations, Agreements, and Long-Term Cooperation in RICE-N",
+    "authors": [
+      "Tianyu Zhang",
+      "Andrew Williams",
+      "Phillip Wozny",
+      "Kai-Hendrik Cohrs",
+      "Koen Ponse",
+      "Marco Jiralerspong",
+      "Soham Rajesh Phade",
+      "Sunil Srinivasa",
+      "Lu Li",
+      "Yang Zhang",
+      "Prateek Gupta",
+      "Erman Acar",
+      "Irina Rish",
+      "Yoshua Bengio",
+      "Stephan Zheng"
+    ],
+    "group": "journals-conferences",
+    "sort_date": "2025-07",
+    "url": "https://proceedings.mlr.press/v267/zhang25ce.html",
+    "appearances": [
+      {
+        "venue": "ICML 2025",
+        "date": "2025-07",
+        "status": "published",
+        "type": "conference",
+        "url": "https://proceedings.mlr.press/v267/zhang25ce.html",
+        "display_status": ""
+      }
+    ],
+    "authorship_annotations": [
+      {
+        "meaning": "Equal contribution",
+        "authors": [
+          "Andrew Williams",
+          "Tianyu Zhang",
+          "Phillip Wozny",
+          "Kai-Hendrik Cohrs"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "work-using-unity",
+    "title": "Using Unity to Help Solve Reinforcement Learning",
+    "authors": [
+      "Andrew Williams",
+      "Connor Brennan",
+      "Omar G. Younis",
+      "Vedant Vyas",
+      "Daria Yasafova",
+      "Irina Rish"
+    ],
+    "group": "journals-conferences",
+    "sort_date": "2024-12-12",
+    "url": "https://nips.cc/virtual/2024/poster/97723",
+    "appearances": [
+      {
+        "venue": "NeurIPS 2024 Datasets and Benchmarks",
+        "date": "2024-12-12",
+        "status": "published",
+        "type": "conference",
+        "url": "https://nips.cc/virtual/2024/poster/97723",
+        "display_status": ""
+      }
+    ],
+    "authorship_annotations": [
+      {
+        "meaning": "Equal contribution (group 1)",
+        "authors": [
+          "Andrew Williams",
+          "Connor Brennan"
+        ]
+      },
+      {
+        "meaning": "Equal contribution (group 2)",
+        "authors": [
+          "Omar G. Younis",
+          "Vedant Vyas"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "work-proactive-contact-tracing",
+    "title": "Proactive Contact Tracing",
+    "authors": [
+      "Prateek Gupta",
+      "Tegan Maharaj",
+      "Martin Weiss",
+      "Nasim Rahaman",
+      "Hannah Alsdurf",
+      "Nanor Minoyan",
+      "Soren Harnois-Leblanc",
+      "Joanna Merckx",
+      "Andrew Williams",
+      "Victor Schmidt",
+      "Pierre-Luc St-Charles",
+      "Akshay Patel",
+      "Yang Zhang",
+      "David L. Buckeridge",
+      "Christopher Pal",
+      "Bernhard Schölkopf",
+      "Yoshua Bengio"
+    ],
+    "group": "journals-conferences",
+    "sort_date": "2023-03-13",
+    "url": "https://doi.org/10.1371/journal.pdig.0000199",
+    "appearances": [
+      {
+        "venue": "PLOS Digital Health",
+        "date": "2023-03-13",
+        "status": "published",
+        "type": "journal",
+        "url": "https://doi.org/10.1371/journal.pdig.0000199",
+        "display_status": ""
+      }
+    ],
+    "authorship_annotations": [
+      {
+        "meaning": "Equal contribution (group 1)",
+        "authors": [
+          "Prateek Gupta",
+          "Tegan Maharaj",
+          "Martin Weiss",
+          "Nasim Rahaman"
+        ]
+      },
+      {
+        "meaning": "Equal contribution (group 2)",
+        "authors": [
+          "Hannah Alsdurf",
+          "Nanor Minoyan",
+          "Soren Harnois-Leblanc",
+          "Joanna Merckx",
+          "Andrew Williams"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "work-predicting-infectiousness",
+    "title": "Predicting Infectiousness for Proactive Contact Tracing",
+    "authors": [
+      "Yoshua Bengio",
+      "Prateek Gupta",
+      "Tegan Maharaj",
+      "Martin Weiss",
+      "Nasim Rahaman",
+      "Tristan Deleu",
+      "Eilif Muller",
+      "Meng Qu",
+      "Victor Schmidt",
+      "Pierre-Luc St-Charles",
+      "Hannah Alsdurf",
+      "Olexa Bilanuik",
+      "David Buckeridge",
+      "Gáetan Marceau Caron",
+      "Pierre-Luc Carrier",
+      "Joumana Ghosn",
+      "Satya Ortiz-Gagne",
+      "Chris Pal",
+      "Irina Rish",
+      "Bernhard Schölkopf",
+      "Abhinav Sharma",
+      "Jian Tang",
+      "Andrew Williams"
+    ],
+    "group": "journals-conferences",
+    "sort_date": "2021-05",
+    "url": "https://arxiv.org/abs/2010.12536",
+    "appearances": [
+      {
+        "venue": "ICLR 2021 (oral)",
+        "date": "2021-05",
+        "status": "published",
+        "type": "conference",
+        "url": "https://arxiv.org/abs/2010.12536",
+        "display_status": ""
+      }
+    ],
+    "authorship_annotations": [
+      {
+        "meaning": "Equal contribution",
+        "authors": [
+          "Yoshua Bengio",
+          "Prateek Gupta",
+          "Tegan Maharaj",
+          "Martin Weiss",
+          "Nasim Rahaman"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "work-dellmphi",
+    "title": "DeLLMphi: A Multi-Turn Method for Multi-Agent Forecasting",
+    "authors": [
+      "Andrew Robert Williams",
+      "Martin Weiss",
+      "Victoria Feere",
+      "Nasim Rahaman",
+      "Hugo Larochelle"
+    ],
+    "group": "workshops",
+    "sort_date": "2025-11-04",
+    "url": "https://openreview.net/forum?id=W7a4UjLk1I",
+    "appearances": [
+      {
+        "venue": "MTI-LLM Workshop at NeurIPS 2025",
+        "date": "2025-11-04",
+        "status": "published",
+        "type": "workshop",
+        "url": "https://openreview.net/forum?id=W7a4UjLk1I",
+        "display_status": ""
+      }
+    ],
+    "authorship_annotations": []
+  },
+  {
+    "id": "work-theory-many-minds",
+    "title": "Scalable Approaches for a Theory of Many Minds",
+    "authors": [
+      "Maximilian Puelma Touzel",
+      "Amin Memarian",
+      "Matthew Riemer",
+      "Andrei Mircea",
+      "Andrew Williams",
+      "Elin Ahlstrand",
+      "Lucas Lehnert",
+      "Rupali Bhati",
+      "Guillaume Dumas",
+      "Irina Rish"
+    ],
+    "group": "workshops",
+    "sort_date": "2024-07",
+    "url": "https://openreview.net/pdf?id=P0oG5gDh6T",
+    "appearances": [
+      {
+        "venue": "Agentic Markets Workshop at ICML 2024",
+        "date": "2024-07",
+        "status": "published",
+        "type": "workshop",
+        "url": "https://openreview.net/pdf?id=P0oG5gDh6T",
+        "display_status": ""
+      }
+    ],
+    "authorship_annotations": []
+  },
+  {
+    "id": "work-lag-llama",
+    "title": "Lag-Llama: Towards Foundation Models for Time Series Forecasting",
+    "authors": [
+      "Kashif Rasul",
+      "Arjun Ashok",
+      "Andrew Williams",
+      "Arian Khorasani",
+      "George Adamopoulos",
+      "Rishika Bhagwatkar",
+      "Marin Biloš",
+      "Hena Ghonia",
+      "Nadhir Vincent Hassen",
+      "Anderson Schneider",
+      "Sahil Garg",
+      "Alexandre Drouin",
+      "Nicolas Chapados",
+      "Yuriy Nevmyvaka",
+      "Irina Rish"
+    ],
+    "group": "workshops",
+    "sort_date": "2023-12",
+    "url": "https://arxiv.org/abs/2310.08278",
+    "appearances": [
+      {
+        "venue": "NeurIPS 2023 R0-FoMo Workshop",
+        "date": "2023-12",
+        "status": "published",
+        "type": "workshop",
+        "url": "https://arxiv.org/abs/2310.08278",
+        "display_status": ""
+      }
+    ],
+    "authorship_annotations": []
+  },
+  {
+    "id": "work-random-initialization",
+    "title": "Random Initialization Can’t Catch Up: The Advantage of Language Model Transfer for Time Series Forecasting",
+    "authors": [
+      "Roland Riachi",
+      "Kashif Rasul",
+      "Arjun Ashok",
+      "Prateek Humane",
+      "Alexis Roger",
+      "Andrew Williams",
+      "Yuriy Nevmyvaka",
+      "Irina Rish"
+    ],
+    "group": "workshops",
+    "sort_date": "2025-07",
+    "url": "https://icml.cc/virtual/2025/47500",
+    "appearances": [
+      {
+        "venue": "1st ICML Workshop on Foundation Models for Structured Data",
+        "date": "2025-07",
+        "status": "published",
+        "type": "workshop",
+        "url": "https://icml.cc/virtual/2025/47500",
+        "display_status": ""
+      }
+    ],
+    "authorship_annotations": [
+      {
+        "meaning": "Equal contribution",
+        "authors": [
+          "Roland Riachi",
+          "Andrew Williams"
+        ]
+      },
+      {
+        "meaning": "Main advisor",
+        "authors": [
+          "Andrew Williams"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "work-superforecaster-personas",
+    "title": "Can LLMs Faithfully Enact Superforecaster Personas?",
+    "authors": [
+      "Andrew Robert Williams",
+      "Evan Jiang",
+      "Martin Weiss",
+      "Nasim Rahaman",
+      "Hugo Larochelle"
+    ],
+    "group": "workshops",
+    "sort_date": "2026-10-09",
+    "url": "https://openreview.net/pdf?id=HX6jfNkOYP",
+    "appearances": [
+      {
+        "venue": "Social Sim Workshop at COLM 2026",
+        "date": "2026-10-09",
+        "status": "published",
+        "type": "workshop",
+        "url": "https://openreview.net/pdf?id=HX6jfNkOYP",
+        "display_status": ""
+      }
+    ],
+    "authorship_annotations": []
+  },
+  {
+    "id": "work-beyond-naive-prompting",
+    "title": "Beyond Naïve Prompting: Strategies for Improved Context-aided Forecasting with LLMs",
+    "authors": [
+      "Arjun Ashok",
+      "Andrew Robert Williams",
+      "Vincent Zhihao Zheng",
+      "Irina Rish",
+      "Nicolas Chapados",
+      "Étienne Marcotte",
+      "Valentina Zantedeschi",
+      "Alexandre Drouin"
+    ],
+    "group": "journals-conferences",
+    "sort_date": "2026-07",
+    "url": "https://openreview.net/forum?id=dkjHHFJkVI",
+    "appearances": [
+      {
+        "venue": "TMLR",
+        "date": "2026-07",
+        "status": "accepted",
+        "type": "journal",
+        "url": "https://openreview.net/forum?id=dkjHHFJkVI",
+        "display_status": ""
+      },
+      {
+        "venue": "XTempLLMs Workshop at COLM 2025",
+        "date": "2025-10-10",
+        "status": "published",
+        "type": "workshop",
+        "url": "https://arxiv.org/abs/2508.09904",
+        "display_status": ""
+      },
+      {
+        "venue": "NeurIPS 2025 BERT²S Workshop",
+        "date": "2025-12-07",
+        "status": "published",
+        "type": "workshop",
+        "url": "https://openreview.net/forum?id=fgcNDgZVfW",
+        "display_status": ""
+      }
+    ],
+    "authorship_annotations": []
+  },
+  {
+    "id": "work-dr-cik",
+    "title": "Dr-CiK: A Testbed for Foresight-Driven Agents",
+    "authors": [
+      "Yihong Tang",
+      "Andrew Robert Williams",
+      "Arjun Ashok",
+      "Vincent Zhihao Zheng",
+      "Lijun Sun",
+      "Alexandre Drouin",
+      "Issam H. Laradji",
+      "Étienne Marcotte",
+      "Valentina Zantedeschi"
+    ],
+    "group": "workshops",
+    "sort_date": "2026-07",
+    "url": "https://openreview.net/forum?id=dHlMWk5X7O",
+    "appearances": [
+      {
+        "venue": "2nd ICML Workshop on Foundation Models for Structured Data",
+        "date": "2026-07",
+        "status": "published",
+        "type": "workshop",
+        "url": "https://openreview.net/forum?id=dHlMWk5X7O",
+        "display_status": ""
+      }
+    ],
+    "authorship_annotations": []
+  },
+  {
+    "id": "work-impermanent",
+    "title": "Impermanent: A Live Benchmark for Temporal Generalization in Time Series Forecasting",
+    "authors": [
+      "Azul Garza",
+      "Renée Rosillo",
+      "Rodrigo Mendoza-Smith",
+      "David Salinas",
+      "Andrew Robert Williams",
+      "Arjun Ashok",
+      "Mononito Goswami",
+      "José Martín Juárez"
+    ],
+    "group": "workshops",
+    "sort_date": "2026-04-26",
+    "url": "https://openreview.net/forum?id=EOoinHRJ0P",
+    "appearances": [
+      {
+        "venue": "ICLR 2026 Workshop on Time Series in the Age of Large Models",
+        "date": "2026-04-26",
+        "status": "published",
+        "type": "workshop",
+        "url": "https://openreview.net/forum?id=EOoinHRJ0P",
+        "display_status": ""
+      }
+    ],
+    "authorship_annotations": []
+  },
+  {
+    "id": "work-overcoming-modality-gap",
+    "title": "Overcoming the Modality Gap in Context-Aided Forecasting",
+    "authors": [
+      "Vincent Zhihao Zheng",
+      "Étienne Marcotte",
+      "Arjun Ashok",
+      "Andrew Robert Williams",
+      "Lijun Sun",
+      "Alexandre Drouin",
+      "Valentina Zantedeschi"
+    ],
+    "group": "journals-conferences",
+    "sort_date": "2026-07",
+    "url": "https://www.servicenow.com/research/publication/vincent-zhihao-zheng-over-icml2026.html",
+    "appearances": [
+      {
+        "venue": "ICLR 2026 Workshop on Time Series in the Age of Large Models",
+        "date": "2026-04-26",
+        "status": "published",
+        "type": "workshop",
+        "url": "https://openreview.net/forum?id=QC3CYutko1",
+        "display_status": ""
+      },
+      {
+        "venue": "ICML 2026",
+        "date": "2026-07",
+        "status": "published",
+        "type": "conference",
+        "url": "https://www.servicenow.com/research/publication/vincent-zhihao-zheng-over-icml2026.html",
+        "display_status": ""
+      }
+    ],
+    "authorship_annotations": []
+  },
+  {
+    "id": "work-rice-m-cbam",
+    "title": "Stress-Testing CBAM under Export Reallocation with RICE-M: A Multi-Agent Reinforcement Learning Climate-Economic Model with MRIO-Calibrated Trade",
+    "authors": [
+      "Phillip Wozny",
+      "Andrew Williams",
+      "Koen Ponse",
+      "Kai-Hendrik Cohrs",
+      "Erman Acar"
+    ],
+    "group": "workshops",
+    "sort_date": "2026-11",
+    "url": "https://www.plan4planet.org/papers/",
+    "appearances": [
+      {
+        "venue": "AAAI 2026 Fall Symposium — Planning for a Better Planet (Plan4Planet)",
+        "date": "2026-11",
+        "status": "extended abstract",
+        "type": "workshop",
+        "url": "https://www.plan4planet.org/papers/",
+        "display_status": "extended abstract"
+      }
+    ],
+    "authorship_annotations": []
+  },
+  {
+    "id": "work-ai-global-climate-cooperation-2022",
+    "title": "AI for Global Climate Cooperation: Modeling Global Climate Negotiations, Agreements, and Long-Term Cooperation in RICE-N",
+    "authors": [
+      "Tianyu Zhang",
+      "Andrew Williams",
+      "Soham Phade",
+      "Sunil Srinivasa",
+      "Yang Zhang",
+      "Prateek Gupta",
+      "Yoshua Bengio",
+      "Stephan Zheng"
+    ],
+    "group": "workshops",
+    "sort_date": "2022-11",
+    "url": "https://arxiv.org/abs/2208.07004",
+    "appearances": [
+      {
+        "venue": "arXiv",
+        "date": "2022-08-15",
+        "status": "preprint",
+        "type": "preprint",
+        "url": "https://arxiv.org/abs/2208.07004",
+        "display_status": "preprint"
+      },
+      {
+        "venue": "AAAI 2022 Fall Symposium — The Role of AI in Responding to Climate Challenges",
+        "date": "2022-11",
+        "status": "published",
+        "type": "workshop",
+        "url": "https://arxiv.org/abs/2208.07004",
+        "display_status": ""
+      }
+    ],
+    "authorship_annotations": []
+  }
+]

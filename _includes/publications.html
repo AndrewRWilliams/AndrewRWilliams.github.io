@@ -1,0 +1,33 @@
+<ol class="publication-list">
+{% for paper in include.papers %}
+  {% assign primary = paper.appearances | where: 'type', 'journal' | first %}
+  {% unless primary %}{% assign primary = paper.appearances | where: 'type', 'conference' | first %}{% endunless %}
+  {% unless primary %}{% assign primary = paper.appearances | where: 'type', 'workshop' | first %}{% endunless %}
+  {% unless primary %}{% assign primary = paper.appearances | first %}{% endunless %}
+  <li id="{{ paper.id }}">
+    <div class="publication-main">
+      <h3><a href="{{ paper.url | escape }}">{{ paper.title | escape }}</a></h3>
+      <p class="publication-authors">{% for author in paper.authors %}{% if author == 'Andrew Williams' or author == 'Andrew Robert Williams' or author == 'Andrew R. Williams' %}<strong>{{ author }}</strong>{% else %}{{ author }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+    </div>
+    <aside class="publication-meta" aria-label="Publication details">
+      <p class="publication-year">{{ primary.date | slice: 0, 4 }}</p>
+      <p><a href="{{ primary.url | escape }}">{{ primary.venue | escape }}</a>{% if primary.display_status != '' %} · {{ primary.display_status | escape }}{% endif %}</p>
+      {% if paper.appearances.size > 1 or paper.authorship_annotations.size > 0 %}
+      <details class="publication-details">
+        <summary>Details</summary>
+        {% if paper.appearances.size > 1 %}
+        <ul class="publication-venues">
+        {% for appearance in paper.appearances %}
+          <li><a href="{{ appearance.url | escape }}">{{ appearance.venue | escape }}</a> · {{ appearance.date | escape }}{% if appearance.display_status != '' %} · {{ appearance.display_status | escape }}{% endif %}</li>
+        {% endfor %}
+        </ul>
+        {% endif %}
+        {% for annotation in paper.authorship_annotations %}
+        <p class="publication-note">{{ annotation.meaning | escape }}: {{ annotation.authors | join: ', ' | escape }}</p>
+        {% endfor %}
+      </details>
+      {% endif %}
+    </aside>
+  </li>
+{% endfor %}
+</ol>

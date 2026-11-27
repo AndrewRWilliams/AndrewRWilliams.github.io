@@ -1,12 +1,13 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   {% include head.html %}
   <body>
     {% include header.html %}
-    <article class="group">
-      {{ content }}
-    </article>
-    {% include print-footer.html %}
+    <main id="main" tabindex="-1">
+      <article class="group">
+        {{ content }}
+      </article>
+    </main>
     {% include footer.html %}
   </body>
 </html>

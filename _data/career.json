@@ -1,0 +1,53 @@
+{
+  "roles": [
+    {
+      "id": "education-phd-computer-science",
+      "title": "Ph.D. in Computer Science — Université de Montréal",
+      "start": "2023-09",
+      "end": null,
+      "description": "AI systems for decision support under uncertainty under [Irina Rish](https://www.irina-rish.com/home) and [Nicolas Chapados](https://chapados.ca/)."
+    },
+    {
+      "id": "role-stealth",
+      "title": "Co-founder and Technical Lead — Stealth",
+      "start": "2025-11",
+      "end": null,
+      "description": "Decision support in multi-agent systems."
+    },
+    {
+      "id": "role-servicenow-visiting-researcher",
+      "title": "Visiting Researcher — ServiceNow Research",
+      "start": "2024-04",
+      "end": "2026-04",
+      "description": "General-purpose forecasting with contextual information."
+    },
+    {
+      "id": "role-yoshua-bengio-intern",
+      "title": "Research Intern — Mila",
+      "start": "2022-06",
+      "end": "2023-08",
+      "description": "Multi-agent deep learning for social good in [Yoshua Bengio](https://yoshuabengio.org/)'s lab."
+    },
+    {
+      "id": "role-technopedagogical-consultant",
+      "title": "Technopedagogical Consultant — Université de Montréal",
+      "start": "2021-11",
+      "end": "2023-08",
+      "description": "AI and education at the university pedagogy center."
+    },
+    {
+      "id": "education-msc-computer-science",
+      "title": "M.Sc. in Computer Science — Université de Montréal",
+      "start": "2018-09",
+      "end": "2021-09",
+      "description": "Quantum machine learning at the LITQ lab under [Gilles Brassard](http://www.iro.umontreal.ca/~brassard/web/en/) and [Alain Tapp](https://sites.google.com/view/alain-tapp-mila/)."
+    },
+    {
+      "id": "education-bsc-mathematics-economics",
+      "title": "B.Sc. in Mathematics and Economics — Concordia University",
+      "start": "2015-09",
+      "end": "2018-04",
+      "description": "Real analysis, probability theory, game theory, intergenerational mobility."
+    }
+  ]
+}

@@ -1,71 +1,113 @@
-# [tufte-css-jekyll](https://github.com/sdruskat/tufte-css-jekyll)
+# FranglAI / Andrew R. Williams
 
-Based on Stephan Druskat's tufte-css-jekyll theme.
+Jekyll source for https://www.franglai.com. Content changes remain local until you
+deliberately commit, push, and merge to `master`.
 
-## [tufte-css](https://github.com/edwardtufte/tufte-css) wrapped in a comfy Jekyll theme with `rake` support
+## Local editor and preview (WSL Ubuntu)
 
-*tufte-css-jekyll* aims at closely mimicking the [Edward Tufte](https://www.edwardtufte.com/tufte/)-inspired styles from [*tufte-css*](https://github.com/edwardtufte/tufte-css) ([MIT License](https://github.com/edwardtufte/tufte-css/blob/gh-pages/LICENSE)) in the framework of a [Jekyll](http://jekyllrb.com/) theme for satic pages.
-
-It is based heavily on previous work by [Clay Harmon](http://www.clayharmon.com/), who provides [*tufte-jekyll*](https://github.com/clayh53/tufte-jekyll) ([MIT License](https://github.com/clayh53/tufte-jekyll/blob/master/LICENSE)) which also draws heavily on *tufte-css*, albeit with some stylistical deviations. In comparison, *tufte-css-jekyll* tries to stay as true to *tufte-css* as possible.
-
-*tufte-css-jekyll* also makes use of a boilerplate [`rake`](https://github.com/ruby/rake) [file](https://github.com/sdruskat/tufte-css-jekyll/blob/src/Rakefile) (provided by [Ellen Gummesson](http://ellengummesson.com/) at [jekyll-rake-boilerplate](https://github.com/gummesson/jekyll-rake-boilerplate)), which makes it easy to commandeer the Jekyll site via a number of easy-to-use [commands](#work-with-the-site-comfortably-with-rake). It alo provides a custom [Rakefile](https://github.com/sdruskat/tufte-css-jekyll/blob/src/DeployToGithub.Rakefile), which makes it easy to push the site to a [GitHub page](https://pages.github.com/).
-
-## Demo page
-
-A demo-page can be found at [sdruskat.github.io/tufte-css-jekyll/](https://sdruskat.github.io/tufte-css-jekyll/). The page ["Tufte CSS"](https://sdruskat.github.io/tufte-css-jekyll/page/) on this site aims at reproducing the [*tufte-css* demo page](https://edwardtufte.github.io/tufte-css/).
-
-## Installation
-
-[Download](https://github.com/sdruskat/tufte-css-jekyll/releases) or [clone this repository](https://github.com/sdruskat/tufte-css-jekyll.git).
-
-## Usage
-
-The source files live in the default branch `src`. Make your changes there, and you're ready to deploy.
-
-If you are new to Jekyll, check out the [Jekyll documentation](https://jekyllrb.com/docs/home/) first.
-
-### Some theme specifics
-
-- The **large site title (and subtitle)** can be switched on/off by setting the value for `header` in `_config.yml` to false.
-
-- The **order of pages** in the menu can be determined by defining a `weight` for the pages.
-
-### Building and testing the site
-
-In order to build and test the site with Jekyll's own tools, go the the root folder of the project on the command line and do
-
-```
-jekyll build
-jekyll serve -w
+```bash
+cd ~/projects/AndrewRWilliams.github.io
+bash scripts/setup.sh       # first use, or after Gemfile changes
+bash scripts/preview.sh
 ```
 
-Navigate to the link provided by the Jekyll CLI and you will see the newly built page.
+Open http://localhost:4173/__editor/ for the Markdown editor beside the actual
+Jekyll preview. Autosave writes local files after a short pause; it never uses Git.
+Turn autosave off for explicit saves, or press Ctrl/Cmd+S. The preview rebuilds
+after edits in this editor or an external editor. Build errors appear below the
+editor. A file changed externally is not silently overwritten.
 
-### Work with the site comfortably with `rake`
+Open http://localhost:4173/ for the standalone preview. Both views reload after a
+successful build. Stop the server with Ctrl+C. Use `--port 4174` to choose another
+port. The editor is bound to loopback only and must not be exposed or deployed.
 
-From the root of the project, you can run a number of commands in order to work with the site. They are basically those from [Ellen Gummesson](http://ellengummesson.com/)'s boilerplate' [`rake` file](https://github.com/gummesson/jekyll-rake-boilerplate). They are listed here for convenience.
+From Windows PowerShell:
 
-- `rake post["Title"]` creates a new post in the `_posts` directory by reading the default template file, adding the title you've specified and generating a filename by using the current date and the title.
+```powershell
+wsl -d Ubuntu -- bash /home/williaar/projects/AndrewRWilliams.github.io/scripts/preview.sh
+```
 
-- `rake draft["Title"]` creates a new post in the `_drafts` directory by reading the default template file, adding the title you've specified and generating a filename.
+Or run `preview.ps1` from this repository. The restart command works after the
+Codex session closes.
 
-- `rake publish` moves a post from the `_drafts` directory to the `_posts` directory and appends the current date to it. It'll list all drafts and then you'll get to choose which draft to move by providing a number.
+## What to edit
 
-- `rake page["Title","path/to/folder"]` creates a new page. If the file path is not specified the page will get placed in the site's source directory.
+| File | Purpose |
+| --- | --- |
+| `index.md` | About text; existing wording retained |
+| `work/introduction.md` | Your research introduction; currently blank |
+| `_projects/*.md` | Project pages, initially copied verbatim from the Career Inventory |
+| `_data/publications.json` | Exported publication metadata |
+| `_data/career.json` | Exported role titles, dates, and website descriptions |
+| `cv.md` | CV page and PDF link |
+| `_posts/` | Finished writing, when ready |
+| `_drafts/archive/` | Preserved former placeholder posts; not published |
+| `docs/public-content.json` | Explicit Career Inventory selection |
+| `css/site.css` | Layout and light/dark refinements |
 
-### Deploying to [GitHub pages](https://pages.github.com/)
+The main navigation is About, Research, CV. Blog and Projects listing routes are
+retained; unfinished writing is absent from navigation. New writing can use the
+existing `blog` category and post layout.
 
-Depending on whether you want to deploy to a project (branch `gh-pages`) or a user/organization (branch master in specific repository `user.github.io`), you can use the [`DeployToGithub.Rakefile`](https://github.com/sdruskat/tufte-css-jekyll/blob/src/DeployToGithub.Rakefile) with the respective argument.
+## Career Inventory export
 
-`rake -f DeployToGithub.Rakefile publish` will publish the page to the `gh-pages` branch of your repository, while `rake -f DeployToGithub.Rakefile publishmaster` will publish a user/organization page.
+The private `career_documents` checkout is needed only when refreshing exports.
+Public site builds require neither it nor credentials.
 
-In detail, this will `git commit` changes to `src` with a boilerplate commit message and `git push` to `origin/src`, then checkout `gh-pages` (or `master`), remove everything, copy the build result (in `./site`) from a tmp directory to the branch, `commit` with a timestamp, force `push` to the respective branch, an checkout `src` again.
+```bash
+~/projects/cvs_and_resumes/career_documents/.venv/bin/python \
+  scripts/import_career.py ~/projects/cvs_and_resumes/career_documents --cv
+```
 
-## Contributing
+The allowlist in `docs/public-content.json` selects records and exact content
+fragments. The exporter rejects non-ready records and unresolved factual conflicts,
+and converts document-specific numbered citations into linked footnotes for each project. It emits only selected
+publication metadata, role titles/dates, and selected project wording. Publication
+appearances remain grouped under their scholarly work.
 
-Bug reports and pull requests are welcome on GitHub at https://github.com/sdruskat/tufte-css-jekyll. This project is intended to be a safe, welcoming space for collaboration, and contributors are expected to adhere to the [Contributor Covenant](http://contributor-covenant.org) code of conduct.
+`--cv` builds a public academic CV in an isolated temporary directory using the
+existing compiler. Email and location are included; phone and references are
+excluded. Private source files and its generated documents are left unchanged.
+The refreshed PDF is copied to `assets/cv/`.
 
-## License
+The homepage uses the approved Stealth description; `cv_hidden_roles` currently
+omits that appointment from the CV. The private source identifier is resolved
+locally and is never exported. The CV uses substantive inventory
+fragments for research and teaching roles. `cv_research_roles` selects the
+research role fragments separately from the homepage's one-liners. It consolidates
+affiliations and projects into one Research and Professional Experience section,
+preserving separate affiliation and project dates when they differ. The research
+interest line appears in the header; teaching, academic service and supervision,
+and skills/languages are grouped into the agreed high-level sections. Papers
+appear under their primary venue, with explicit publication statuses preserved.
+`cv_course_entries` holds user-supplied teaching and course-supervision entries
+with links to official course information and notes distinguishing verified
+course metadata from participation dates supplied by the user.
+Verified metadata corrections live in `publication_overrides` with source links.
+`cv_peer_review` lists venues by descending year, with conferences first,
+then workshops and symposia. It includes no paper counts or private review details.
+The private inventory is never rewritten. Local review copies of the compiled
+YAML and Markdown are saved under `.preview/cv-audit/`.
+Its design and bundled fonts are taken from the Google CV application specified
+by `cv_style_source`: TeX Gyre Termes, black text and headings, underlined links.
 
-The theme is available as open source under the terms of the [MIT License](http://opensource.org/licenses/MIT).
+Exporting replaces the selected imported project pages. Keep your edits in the
+Career Inventory if they should survive refreshes, or edit the public pages and
+review their diffs before reimporting. The export never runs automatically during
+preview or deployment.
 
+## Checks and publication
+
+```bash
+bundle exec jekyll build
+python3 scripts/check_site.py
+python3 -m unittest discover -s tests
+```
+
+To also exercise PDF regeneration, source preservation, privacy checks, and
+clickable paper links, run the tests with the Career Inventory virtualenv and
+`CAREER_INVENTORY` set to its directory.
+
+Pull requests build and check the site without deploying. The existing Pages
+workflow deploys only pushes to `master` or a deliberate manual run on `master`.
+No editor or preview script commits, pushes, or deploys.

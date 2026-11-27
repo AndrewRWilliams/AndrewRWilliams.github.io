@@ -1,0 +1,11 @@
+<ul class="role-list">
+{% for role in include.roles %}
+<li>
+  <div class="role-main">
+    <span class="role-title">{{ role.title }}</span><br>
+    <span class="role-dates">{{ role.start }} – {{ role.end | default: 'present' }}</span>
+  </div>
+  {% if role.description %}<aside class="role-description" aria-label="Role description">{{ role.description | markdownify }}</aside>{% endif %}
+</li>
+{% endfor %}
+</ul>

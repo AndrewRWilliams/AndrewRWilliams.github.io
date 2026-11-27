@@ -1,0 +1,9 @@
+<div class="project-list">
+{% assign projects = site.projects | sort: 'order' %}
+{% for project in projects %}
+  <section class="project-summary">
+    <h3><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
+    {{ project.content | markdownify }}
+  </section>
+{% endfor %}
+</div>

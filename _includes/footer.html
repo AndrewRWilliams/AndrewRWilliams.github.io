@@ -1,13 +1,7 @@
-<footer>
-  <hr class="slender">
-<div class="credits">
-<span>&copy; {{ site.time | date: '%Y' }} 
-  {% if site.email == "" or site.email == nil %}
-	{{site.author }}</span></br> <br>    
-  {% else %}
-		<a href="mailto:{{ site.email }}">{{site.author}}</a></span></br> <br>    
-  {% endif %}  
-
-<span>Created with <a href="//jekyllrb.com">Jekyll</a> and the theme <a href="//github.com/sdruskat/tufte-css-jekyll">tufte-css-jekyll</a>.</span> 
-</div>  
+<footer class="site-footer">
+  <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+  <div class="footer-meta">
+    <span>&copy; {{ site.time | date: '%Y' }} {{ site.author }}</span>
+    <span><a href="https://jekyllrb.com/">Jekyll</a> · <a href="https://github.com/sdruskat/tufte-css-jekyll">Tufte theme</a></span>
+  </div>
 </footer>
