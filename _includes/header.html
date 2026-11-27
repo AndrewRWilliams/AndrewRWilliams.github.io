@@ -9,7 +9,15 @@
   </div>
   <div class="site-identity">
     <a class="site-name" href="{{ '/' | relative_url }}">{{ site.name }}</a>
-    <a class="site-brand" href="https://www.google.com/search?q=franglais">{{ site.title }}</a>
+    <div class="site-brand">
+      <span>{{ site.title }}</span>
+      <details class="brand-info">
+        <summary aria-label="About the name FranglAI">i</summary>
+        <div class="brand-info-bubble">
+          <a href="https://www.google.com/search?q=franglais" target="_blank" rel="noopener noreferrer" aria-label="Search for franglais on Google (opens in a new tab)">Search for “franglais”</a>
+        </div>
+      </details>
+    </div>
   </div>
   <div class="header-navigation">
   <nav aria-label="Main navigation">
