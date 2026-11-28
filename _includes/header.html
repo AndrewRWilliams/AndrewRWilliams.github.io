@@ -11,12 +11,12 @@
     <a class="site-name" href="{{ '/' | relative_url }}">{{ site.name }}</a>
     <div class="site-brand">
       <span>{{ site.title }}</span>
-      <details class="brand-info">
-        <summary aria-label="About the name FranglAI">i</summary>
-        <div class="brand-info-bubble">
+      <span class="brand-info">
+        <button type="button" class="brand-info-trigger" aria-label="About the name FranglAI" aria-describedby="brand-info-description">i</button>
+        <span class="brand-info-bubble" id="brand-info-description" role="tooltip">
           A mix of English and French you'll often find in Montreal
-        </div>
-      </details>
+        </span>
+      </span>
     </div>
   </div>
   <div class="header-navigation">
